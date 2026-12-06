@@ -22,7 +22,7 @@
     "nunjucks": "^3.2.4",
     "playwright": "^1.65.2",
     "sharp": "^0.35.6",
-    "storybook": "^10.3.4",
+    "storybook": "^11.0.1",
     "terser": "^5.51.4"
   }
 }
